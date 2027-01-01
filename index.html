@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fafaf8">
+  <title>Geist McGehee — Systems &amp; Backend Engineer</title>
+  <meta name="description" content="Geist McGehee is a systems and backend engineer in Irvine, California. Explore his work in performance optimization, automation, and distributed systems.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preload" as="font" href="assets/fonts/geist.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <svg class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3 6 7.8 6a2 2 0 0 0 2.4 0L21 6"/></symbol>
+    <symbol id="linkedin" viewBox="0 0 24 24">
+      <path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3.45 1.5h17.1c1.1 0 1.95.85 1.95 1.95v17.1c0 1.1-.85 1.95-1.95 1.95H3.45A1.93 1.93 0 0 1 1.5 20.55V3.45c0-1.1.85-1.95 1.95-1.95ZM5 9.2v10h3.1v-10ZM6.55 4.4a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6ZM10 9.2v10h3.1v-5.1c0-1.5.45-2.5 1.93-2.5 1.33 0 1.68 1.02 1.68 2.5v5.1h3.1v-5.9c0-2.77-1.1-4.4-3.76-4.4-1.51 0-2.5.85-3.05 1.74V9.2Z"/>
+    </symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5.8-8 12-8 12s-8-6.2-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+    <symbol id="up" viewBox="0 0 24 24"><path d="M12 21V3m-7 7 7-7 7 7"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m4 13 5 5L20 6"/></symbol>
+  </svg>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <div class="wrap nav-wrap">
+      <a class="brand" href="#top" aria-label="Geist McGehee, home"><img src="assets/mark.svg" width="65" height="31" alt=""></a>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Navigation menu" hidden><span></span><span></span></button>
+      <nav aria-label="Main" id="navigation">
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="name">
+      <div class="intro">
+        <p class="eyebrow">Systems &amp; Backend Engineer</p>
+        <h1 id="name">Geist McGehee<span>.</span></h1>
+        <p class="summary">I build distributed services, automate data pipelines, and write low-level code where microseconds matter.</p>
+        <div class="hero-links">
+          <a class="button primary" href="mailto:geistmcgehee@gmail.com"><svg aria-hidden="true"><use href="#mail"/></svg> Get in touch</a>
+          <a class="social" href="https://www.linkedin.com/in/geist-mcgehee" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#linkedin"/></svg>LinkedIn<svg aria-hidden="true" class="out"><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+      <div class="art" aria-hidden="true">
+        <img src="assets/stack.svg" width="600" height="520" fetchpriority="high" alt="">
+      </div>
+    </section>
+
+    <section class="wrap section" id="experience" aria-labelledby="work-title">
+      <h2 id="work-title">Experience</h2>
+      <article class="position">
+        <div class="company-mark space" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="currentColor"><path d="M2 33 20 3l4 7-14 23Zm11 0 12.5-20.5L38 33h-8l-4.5-8L21 33Z"/></svg>
+        </div>
+        <div class="position-title">
+          <h3>Software Engineer</h3>
+          <p>Assured Space Access Technologies</p>
+        </div>
+        <div class="when">
+          <p>Jul 2026 — Present</p>
+          <p class="place"><svg aria-hidden="true"><use href="#pin"/></svg>Irvine, CA</p>
+        </div>
+        <div class="contribution">
+          <p>I designed the software for a radar test platform with a planned 30-year service life. As the sole software engineer, I separated hardware control, test execution, and the operator interface so the team can isolate faults in each part.</p>
+          <ul>
+            <li>Cut an embedded C calculation from <strong>200 µs to 2 µs</strong> using fixed-point math.</li>
+            <li>Automated instrument control in Python so the team could finish <strong>100+ measurement sweeps in a week</strong>.</li>
+          </ul>
+          <details>
+            <summary>Inside the 100× speedup</summary>
+            <div class="note">
+              <p>The original calculation took twice the 100 µs time budget. I switched to Q31 fixed-point arithmetic, which represents fractions as scaled integers. In automated tests against a Python reference, the C implementation showed <strong>0.006° RMS error</strong>.</p>
+              <figure aria-label="Calculation time compared to the 100 microsecond deadline">
+                <figcaption>Execution time</figcaption>
+                <div class="bar"><span>Before</span><i style="--size:100%"></i><span>200 µs</span></div>
+                <div class="bar"><span>Deadline</span><i style="--size:50%"></i><span>100 µs</span></div>
+                <div class="bar result"><span>After</span><i style="--size:1%"></i><span>2 µs</span></div>
+              </figure>
+            </div>
+          </details>
+        </div>
+      </article>
+
+      <article class="position">
+        <div class="company-mark rent" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="currentColor"><path d="m4 17 16-13 16 13v18h-7V20L20 13l-9 7v15H4Z"/><path d="M15 26h4v9h-4zm7-5h4v14h-4z"/></svg>
+        </div>
+        <div class="position-title">
+          <h3>Software Engineering Intern</h3>
+          <p>RentReporters <span>·</span> Data Systems &amp; Automation</p>
+        </div>
+        <div class="when">
+          <p>Mar 2026 — May 2026</p>
+          <p class="place"><svg aria-hidden="true"><use href="#pin"/></svg>Newport Beach, CA</p>
+        </div>
+        <div class="contribution">
+          <p>I built JavaScript pipelines to normalize advertising data from Snap, Meta, and Google. The pipelines increased automated collection from <strong>40% to 100%</strong> of the metrics the reporting team needed.</p>
+          <ul>
+            <li>Saved at least <strong>two hours of manual review per day</strong> by automating customer credentialing research.</li>
+          </ul>
+          <details>
+            <summary>How I automated reporting</summary>
+            <div class="note">
+              <p>The three ad platforms reported their metrics in different formats. I used JavaScript to extract the data, convert it to a common format, and load it for reporting. A separate n8n workflow combined Salesforce queries with the ChatGPT API for credentialing research.</p>
+              <figure aria-label="Share of required metrics collected automatically">
+                <figcaption>Automated metric coverage</figcaption>
+                <div class="bar"><span>Before</span><i style="--size:40%"></i><span>40%</span></div>
+                <div class="bar result"><span>After</span><i style="--size:100%"></i><span>100%</span></div>
+              </figure>
+            </div>
+          </details>
+        </div>
+      </article>
+    </section>
+
+    <section class="wrap section" id="projects" aria-labelledby="project-title">
+      <h2 id="project-title">Projects</h2>
+      <div class="projects">
+        <article class="project">
+          <img src="assets/files.svg" width="440" height="156" alt="" loading="lazy">
+          <h3>Distributed File Service</h3>
+          <p>I built a file service that syncs changes across machines. Filesystem events trigger a sync, checksums identify changed content, and write locks and timestamps coordinate concurrent updates.</p>
+          <ul class="tags" aria-label="Technologies"><li>C++</li><li>gRPC</li><li>Protocol Buffers</li></ul>
+        </article>
+        <article class="project">
+          <img src="assets/cache.svg" width="440" height="156" alt="" loading="lazy">
+          <h3>Multithreaded Cache Server</h3>
+          <p>I wrote a cache server that handles concurrent requests over sockets. Semaphores coordinate the worker threads, while shared memory and message queues let processes exchange data.</p>
+          <ul class="tags" aria-label="Technologies"><li>C</li><li>Sockets</li><li>Shared memory</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" id="education" aria-labelledby="education-title">
+      <h2 id="education-title">Education</h2>
+      <article class="school">
+        <div>
+          <h3>Georgia Institute of Technology</h3>
+          <p>Master of Science in Computer Science</p>
+        </div>
+        <p class="when">Aug 2026 — Present</p>
+      </article>
+      <article class="school">
+        <div>
+          <h3>Concordia University Irvine</h3>
+          <p>Bachelor of Science in Computer Science</p>
+          <p class="honors">Summa cum laude <span>·</span> 3.9/4.0 GPA</p>
+        </div>
+        <p class="when">Aug 2023 — May 2026</p>
+      </article>
+    </section>
+  </main>
+
+  <footer id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <h2 id="contact-title">Contact</h2>
+      <div class="contact-links">
+        <div class="email">
+          <a href="mailto:geistmcgehee@gmail.com" id="email-address">geistmcgehee@gmail.com</a>
+          <button class="copy" type="button" aria-label="Copy email address" title="Copy email address" hidden>
+            <svg aria-hidden="true"><use href="#copy"/></svg>
+          </button>
+          <span class="copy-status" role="status"></span>
+        </div>
+        <a class="social" href="https://www.linkedin.com/in/geist-mcgehee" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#linkedin"/></svg>LinkedIn<svg aria-hidden="true" class="out"><use href="#arrow"/></svg></a>
+      </div>
+      <div class="end">
+        <span>© <span id="year">2027</span> Geist McGehee</span>
+        <a href="#top">Back to top <svg aria-hidden="true"><use href="#up"/></svg></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
